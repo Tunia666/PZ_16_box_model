@@ -2,20 +2,23 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Карточки</title>
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
   <body>
     <main class="cards">
-      <article class="card">
+      <article class="card" tabindex="0">
         <div class="card__image">01</div>
         <div class="card__content">
           <h2>Старая типография</h2>
-          <p>Длинное описание места. Увеличьте текст во время проверки.</p>
+          <p>
+            Длинное описание места. Увеличьте текст во время проверки, чтобы убедиться,
+            что карточка корректно тянется вниз благодаря min-height и ничего не обрезается.
+          </p>
         </div>
       </article>
-      <article class="card">
+      <article class="card" tabindex="0">
         <div class="card__image">02</div>
         <div class="card__content">
           <h2>Дом с керамикой</h2>
@@ -23,5 +26,17 @@
         </div>
       </article>
     </main>
+    <section class="scroll-container">
+      <div class="scroll-item">Элемент 1</div>
+      <div class="scroll-item">Элемент 2</div>
+      <div class="scroll-item">Элемент 3</div>
+      <div class="scroll-item">Элемент 4</div>
+      <div class="scroll-item">Элемент 5</div>
+      <div class="scroll-item">Элемент 6</div>
+    </section>
+    <section class="collapse-demo">
+      <div class="collapse-demo__box">Блок с margin-top и margin-bottom: 30px</div>
+      <div class="collapse-demo__box">Соседний блок (отступ между ними 30px, а не 60px)</div>
+    </section>
   </body>
 </html>
